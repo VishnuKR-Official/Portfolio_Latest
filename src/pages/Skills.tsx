@@ -4,32 +4,33 @@ const Skills: React.FC = () => {
     const skills = [
         {
             category: "Languages & Core", items: [
-                { name: "JavaScript", level: 85 },
+                { name: "JavaScript (ES6+)", level: 85 },
+                { name: "TypeScript", level: 75 },
                 { name: "C Language (Basics)", level: 75 },
-                { name: "Java (Basics)", level: 70 }
+                { name: "Java (OOP Basics)", level: 70 }
             ]
         },
         {
             category: "Frontend", items: [
-                { name: "HTML", level: 95 },
-                { name: "CSS", level: 90 },
-                { name: "React", level: 80 },
+                { name: "HTML5 & CSS3", level: 95 },
+                { name: "React.js", level: 82 },
                 { name: "Tailwind CSS", level: 85 },
                 { name: "Bootstrap", level: 85 }
             ]
         },
         {
-            category: "Backend & Database", items: [
-                { name: "Node.js", level: 80 },
-                { name: "Express.js", level: 80 },
-                { name: "MongoDB", level: 75 }
+            category: "Backend & Databases", items: [
+                { name: "Node.js & Express.js", level: 82 },
+                { name: "MongoDB (Mongoose)", level: 80 },
+                { name: "RESTful APIs / MVCS & MVC", level: 80 },
+                { name: "JWT & RBAC Security", level: 78 }
             ]
         },
         {
-            category: "Tools & Others", items: [
+            category: "Tools & Design", items: [
                 { name: "Git / GitHub", level: 90 },
-                { name: "VS Code", level: 95 },
-                { name: "Problem Solving", level: 80 }
+                { name: "Postman & VS Code", level: 90 },
+                { name: "Figma & Eraser.io", level: 78 }
             ]
         }
     ];

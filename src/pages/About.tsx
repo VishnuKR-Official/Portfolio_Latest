@@ -34,29 +34,29 @@ const About: React.FC = () => {
 
                     <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
                         <h3 style={{ fontSize: '2rem', marginBottom: '1rem' }}>
-                            I'm <span style={{ color: 'var(--color-primary)' }}>Vishnu K.R</span>, a Software Engineer.
+                            I'm <span style={{ color: 'var(--color-primary)' }}>Vishnu K.R</span>, a MERN Stack Developer.
                         </h3>
                         <p style={{ color: 'var(--color-text-muted)', marginBottom: '1rem', lineHeight: '1.8' }}>
-                            I am an MBA graduate and former banking professional who has consciously transitioned into software development after discovering a strong interest in programming and problem-solving.
+                            I am an MBA graduate and former banking professional (Karur Vysya Bank) who consciously transitioned into Full Stack Software Engineering after discovering a strong passion for programming and system design.
                         </p>
                         <p style={{ color: 'var(--color-text-muted)', marginBottom: '1rem', lineHeight: '1.8' }}>
-                            While working in banking, I realized my long-term motivation lies in logical thinking, building systems, and technology-driven solutions rather than sales-focused roles.
+                            While working in banking, I realized my long-term motivation lies in logical thinking, building scalable systems, and technology-driven solutions.
                         </p>
                         <p style={{ color: 'var(--color-text-muted)', marginBottom: '1rem', lineHeight: '1.8' }}>
-                            I am currently strengthening my foundation in C and Java programming, OOPs, data structures, and core computer science concepts through hands-on practice, mini projects, and continuous learning.
+                            Currently pursuing intensive MERN Stack Web Development at Brototype, Kochi, I build full-stack web applications using MongoDB, Express.js, React.js, Node.js, JavaScript (ES6+), TypeScript, MVCS/MVC architectures, JWT authentication, and Role-Based Access Control (RBAC).
                         </p>
                         <p style={{ color: 'var(--color-text-muted)', marginBottom: '2rem', lineHeight: '1.8' }}>
-                            I am actively seeking mentorship, guidance, and entry-level opportunities in software development where I can grow as a disciplined and reliable engineer.
+                            I am actively seeking entry-level Full Stack / MERN Stack Developer opportunities where I can contribute as a disciplined, reliable, and growth-focused engineer.
                         </p>
 
                         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
                             <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center' }}>
                                 <MapPin color="var(--color-secondary)" />
-                                <span>Kerala, India</span>
+                                <span>Kochi, Kerala, India</span>
                             </div>
                             <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center' }}>
                                 <Mail color="var(--color-secondary)" />
-                                <a href="mailto:vishnu.kr2050@gmail.com">vishnu.kr2050@gmail.com</a>
+                                <a href="mailto:vkr70628@gmail.com">vkr70628@gmail.com</a>
                             </div>
                             <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center' }}>
                                 <Phone color="var(--color-secondary)" />

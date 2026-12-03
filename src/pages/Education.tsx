@@ -4,9 +4,24 @@ import { GraduationCap } from 'lucide-react';
 const Education: React.FC = () => {
     const educationHistory = [
         {
+            year: "12/2025 - Present",
+            degree: "MERN Stack Web Development",
+            school: "Brototype, Kochi, Kerala",
+            desc: (
+                <>
+                    <p style={{ marginBottom: '0.5rem' }}>Intensive hands-on software engineering program focused on full-stack web development:</p>
+                    <ul style={{ paddingLeft: '1.5rem', marginBottom: '0.5rem' }}>
+                        <li>MongoDB, Express.js, React.js, Node.js, JavaScript (ES6+), TypeScript</li>
+                        <li>MVCS &amp; MVC Architectures, RESTful APIs, JWT &amp; Session Authentication, RBAC</li>
+                        <li>C Programming, OOP, Data Structures, Git/GitHub Workflows &amp; Technical Communication</li>
+                    </ul>
+                </>
+            )
+        },
+        {
             year: "2022 - 2024",
             degree: "Master of Business Administration (MBA), Finance and Marketing",
-            school: "Mahatma Gandhi University, Kerala",
+            school: "Kochi Business School, Mahatma Gandhi University, Kerala (67%)",
             desc: (
                 <>
                     <p style={{ marginBottom: '0.5rem' }}>Postgraduate management program with concentrated study in core business functions such as:</p>
@@ -14,11 +29,19 @@ const Education: React.FC = () => {
                         <li>Strategic Management</li>
                         <li>Financial Analysis and Decision Making</li>
                         <li>Marketing Management</li>
-                        <li>Organizational Behavior & Leadership</li>
-                        <li>Operations & Project Management</li>
+                        <li>Organizational Behavior &amp; Leadership</li>
+                        <li>Operations &amp; Project Management</li>
                     </ul>
                     <p style={{ marginBottom: '0.5rem' }}>Developed capabilities in business analysis, team leadership, strategic planning, and operational execution through coursework, case studies, and collaborative projects.</p>
                 </>
+            )
+        },
+        {
+            year: "2019 - 2022",
+            degree: "Bachelor of Commerce (B.Com), Computer Applications",
+            school: "Swamy Saswathikananda College, Mahatma Gandhi University (72%)",
+            desc: (
+                <p style={{ marginBottom: '0.5rem' }}>Undergraduate degree combining commerce, accounting principles, and foundational computer applications.</p>
             )
         }
     ];
@@ -80,7 +103,7 @@ const Education: React.FC = () => {
                             </span>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '0.5rem' }}>{item.degree}</h3>
                             <h4 style={{ color: 'var(--color-text-muted)', marginBottom: '1rem' }}>{item.school}</h4>
-                            <p style={{ lineHeight: '1.6' }}>{item.desc}</p>
+                            <div style={{ lineHeight: '1.6' }}>{item.desc}</div>
                         </div>
                     </div>
                 ))}

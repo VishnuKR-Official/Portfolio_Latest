@@ -98,7 +98,7 @@ const Contact: React.FC = () => {
                             </div>
                             <div>
                                 <h4 style={{ fontSize: '1.2rem', fontWeight: 600 }}>Email</h4>
-                                <p style={{ color: 'var(--color-text-muted)' }}>vishnu.kr2050@gmail.com</p>
+                                <p style={{ color: 'var(--color-text-muted)' }}>vkr70628@gmail.com</p>
                             </div>
                         </div>
                         <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
@@ -107,7 +107,7 @@ const Contact: React.FC = () => {
                             </div>
                             <div>
                                 <h4 style={{ fontSize: '1.2rem', fontWeight: 600 }}>Location</h4>
-                                <p style={{ color: 'var(--color-text-muted)' }}>Kerala, India</p>
+                                <p style={{ color: 'var(--color-text-muted)' }}>Kochi, Kerala, India</p>
                             </div>
                         </div>
 

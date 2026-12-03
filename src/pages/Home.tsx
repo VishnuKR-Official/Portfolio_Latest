@@ -47,8 +47,8 @@ const Home: React.FC = () => {
                     </h1>
                     <p style={{ fontSize: '1.25rem', color: 'var(--color-text-muted)', maxWidth: '600px', margin: '0 auto 2.5rem', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
                         <img src={profileImage} alt="Vishnu" style={{ width: '50px', height: '50px', borderRadius: '50%', objectFit: 'cover', border: '2px solid var(--color-primary)' }} />
-                        I'm Vishnu K.R, a Full Stack Developer specializing in building exceptional digital experiences.
-                        Currently crafting scalable solutions with React and Node.js.
+                        I'm Vishnu K.R, a MERN Stack &amp; Full Stack Developer specializing in building scalable web applications
+                        with MongoDB, Express.js, React, Node.js, and TypeScript.
                     </p>
                     <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center' }}>
                         <a href="https://github.com/VishnuKR-Official" target="_blank" rel="noopener noreferrer" style={{
@@ -85,7 +85,7 @@ const Home: React.FC = () => {
                 }}>
                     {[
                         { icon: <Code size={40} />, title: 'Frontend Development', desc: 'Building responsive, pixel-perfect user interfaces with React and TypeScript.' },
-                        { icon: <Server size={40} />, title: 'Backend Development', desc: 'Designing robust APIs and microservices using Node.js and Python.' },
+                        { icon: <Server size={40} />, title: 'Backend Development', desc: 'Designing robust RESTful APIs and MVCS/MVC architectures using Node.js, Express.js, and JWT/RBAC.' },
                         { icon: <Database size={40} />, title: 'Database Design', desc: 'Optimizing data structures with PostgreSQL and MongoDB for performance.' }
                     ].map((item, index) => (
                         <div key={index} style={{

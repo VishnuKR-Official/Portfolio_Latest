@@ -65,15 +65,15 @@ const Resume: React.FC = () => {
                     <img src={profileImage} alt="Vishnu K.R" style={{ width: '130px', height: '130px', borderRadius: '50%', objectFit: 'cover' }} />
                     <div style={{ flex: 1 }}>
                         <h1 style={{ fontSize: '2.5rem', marginBottom: '0.5rem', lineHeight: 1 }}>Vishnu <span className="primary-text" style={{ color: 'var(--color-primary)' }}>K.R</span></h1>
-                        <h2 style={{ fontSize: '1.2rem', fontWeight: 500, color: 'var(--color-text-muted)', marginBottom: '1rem' }} className="secondary-text">Full Stack Developer | MBA Graduate</h2>
+                        <h2 style={{ fontSize: '1.2rem', fontWeight: 500, color: 'var(--color-text-muted)', marginBottom: '1rem' }} className="secondary-text">MERN Stack Developer | Full Stack Developer</h2>
 
                         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '0.5rem', fontSize: '0.9rem' }}>
                             <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}><Phone size={14} /> +91 9946524862</div>
-                            <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}><Mail size={14} /> vishnu.kr2050@gmail.com</div>
-                            <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}><MapPin size={14} /> Nettoor P.O, Ernakulam, India</div>
+                            <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}><Mail size={14} /> vkr70628@gmail.com</div>
+                            <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}><MapPin size={14} /> Kochi, Kerala, India</div>
                             <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}><CalendarIcon size={14} /> 31-08-2001</div>
                         </div>
-                        <div style={{ display: 'flex', gap: '1rem', marginTop: '0.8rem', fontSize: '0.9rem' }}>
+                        <div style={{ display: 'flex', gap: '1rem', marginTop: '0.8rem', fontSize: '0.9rem', flexWrap: 'wrap' }}>
                             <a href="https://github.com/VishnuKR-Official" target="_blank" rel="noopener noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '0.3rem', color: 'var(--color-primary)' }}>
                                 <Github size={16} /> github.com/VishnuKR-Official
                             </a>
@@ -90,9 +90,7 @@ const Resume: React.FC = () => {
                         <Users size={20} /> Professional Summary
                     </h3>
                     <p style={{ lineHeight: '1.6', color: 'var(--color-text-muted)', fontSize: '0.95rem' }} className="secondary-text">
-                        Eager to kickstart my career as a Software Engineer, leveraging a strong academic background in Computer Applications and Management.
-                        As an MBA graduate and former Banking Professional, I have consciously transitioned into development, driven by a passion for programming and logical problem-solving.
-                        I aim to contribute efficiently to a dedicated technical team while delivering value through scalable web solutions.
+                        Full Stack Developer who turns complex business requirements into scalable, production-ready web applications. Experienced in the MERN stack (MongoDB, Express.js, React, Node.js), JavaScript (ES6+), TypeScript, and clean MVCS/MVC architectures, with end-to-end skills spanning database design, RESTful APIs, and secure authentication (JWT, RBAC, session management). Transitioned from an MBA and banking background to build reliable, user-focused software solutions.
                     </p>
                 </section>
 
@@ -107,17 +105,17 @@ const Resume: React.FC = () => {
                             </h3>
                             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.8rem' }}>
                                 <div>
-                                    <strong style={{ display: 'block', marginBottom: '0.4rem', fontSize: '0.9rem' }}>Languages & Core</strong>
+                                    <strong style={{ display: 'block', marginBottom: '0.4rem', fontSize: '0.9rem' }}>Languages &amp; Core</strong>
                                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-                                        {['JavaScript', 'Node.js', 'Express.js', 'MongoDB', 'HTML5', 'CSS3', 'Java', 'C'].map(s => (
+                                        {['JavaScript (ES6+)', 'TypeScript', 'Node.js', 'Express.js', 'MongoDB', 'PostgreSQL', 'HTML5', 'CSS3', 'Java', 'C'].map(s => (
                                             <span key={s} className="skill-tag" style={{ fontSize: '0.8rem', padding: '0.2rem 0.6rem', backgroundColor: 'rgba(37, 99, 235, 0.1)', color: 'var(--color-primary)', borderRadius: '4px' }}>{s}</span>
                                         ))}
                                     </div>
                                 </div>
                                 <div>
-                                    <strong style={{ display: 'block', marginBottom: '0.4rem', fontSize: '0.9rem' }}>Frameworks & Tools</strong>
+                                    <strong style={{ display: 'block', marginBottom: '0.4rem', fontSize: '0.9rem' }}>Frameworks, Security &amp; Tools</strong>
                                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-                                        {['React.js', 'Bootstrap', 'Tailwind CSS', 'Git', 'GitHub', 'VS Code'].map(s => (
+                                        {['React.js', 'EJS', 'Bootstrap', 'Tailwind CSS', 'JWT', 'RBAC', 'Git', 'GitHub', 'Postman', 'Figma'].map(s => (
                                             <span key={s} className="skill-tag" style={{ fontSize: '0.8rem', padding: '0.2rem 0.6rem', backgroundColor: 'rgba(37, 99, 235, 0.1)', color: 'var(--color-primary)', borderRadius: '4px' }}>{s}</span>
                                         ))}
                                     </div>
@@ -133,34 +131,37 @@ const Resume: React.FC = () => {
 
                             <div style={{ marginBottom: '1.2rem' }}>
                                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '0.2rem' }}>
-                                    <h4 style={{ fontSize: '1.1rem', fontWeight: 600 }}>User Management & Admin Panel</h4>
-                                    <a href="https://github.com/VishnuKR-Official/UserManagementProject" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.8rem', color: 'var(--color-primary)', display: 'flex', alignItems: 'center', gap: '0.2rem' }}>
+                                    <h4 style={{ fontSize: '1.1rem', fontWeight: 600 }}>ElanSpecs — Full-Stack E-Commerce</h4>
+                                    <a href="https://github.com/VishnuKR-Official/ElanSpecs-Ecommerce" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.8rem', color: 'var(--color-primary)', display: 'flex', alignItems: 'center', gap: '0.2rem' }}>
                                         View Code <ExternalLink size={10} />
                                     </a>
                                 </div>
                                 <p className="secondary-text" style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>
-                                    Full-stack Node/Express/MongoDB application with CRUD operations and role-based access.
+                                    Full-stack eyewear e-commerce application built with Node.js, Express, MongoDB, MVCS architecture, and JWT authentication.
                                 </p>
                             </div>
 
                             <div style={{ marginBottom: '1.2rem' }}>
                                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '0.2rem' }}>
-                                    <h4 style={{ fontSize: '1.1rem', fontWeight: 600 }}>Node.js User Authentication</h4>
-                                    <a href="https://github.com/VishnuKR-Official/User-Authentication-node-project" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.8rem', color: 'var(--color-primary)', display: 'flex', alignItems: 'center', gap: '0.2rem' }}>
+                                    <h4 style={{ fontSize: '1.1rem', fontWeight: 600 }}>Enterprise User Management System (RBAC)</h4>
+                                    <a href="https://github.com/VishnuKR-Official/UserManagementProject" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.8rem', color: 'var(--color-primary)', display: 'flex', alignItems: 'center', gap: '0.2rem' }}>
                                         View Code <ExternalLink size={10} />
                                     </a>
                                 </div>
                                 <p className="secondary-text" style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>
-                                    Secure backend system featuring session cookies and bcrypt password hashing.
+                                    Full-stack Node/Express/MongoDB MVC application with Role-Based Access Control, bcrypt session auth, admin CRUD, and search.
                                 </p>
                             </div>
 
                             <div>
                                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '0.2rem' }}>
-                                    <h4 style={{ fontSize: '1.1rem', fontWeight: 600 }}>Travel & Tourism UI Clone</h4>
+                                    <h4 style={{ fontSize: '1.1rem', fontWeight: 600 }}>eyeBRO — MERN Architecture Learning Hub</h4>
+                                    <a href="https://fulldomaintheorylearingmaterial.vercel.app/" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.8rem', color: 'var(--color-primary)', display: 'flex', alignItems: 'center', gap: '0.2rem' }}>
+                                        Live Link <ExternalLink size={10} />
+                                    </a>
                                 </div>
                                 <p className="secondary-text" style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>
-                                    Responsive frontend layout featuring modern grids, itinerary sections, and sliders.
+                                    Interactive 3D JavaScript, Node.js, and MongoDB architecture cheatsheet with dynamic theming and Web Audio API sound effects.
                                 </p>
                             </div>
                         </section>
@@ -172,13 +173,13 @@ const Resume: React.FC = () => {
                             </h3>
                             <div style={{ marginBottom: '1.5rem' }}>
                                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '0.2rem' }}>
-                                    <h4 style={{ fontSize: '1.1rem', fontWeight: 600 }}>Branch Sales & Service Executive</h4>
-                                    <span className="secondary-text" style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>08/2024 – Present</span>
+                                    <h4 style={{ fontSize: '1.1rem', fontWeight: 600 }}>Branch Sales &amp; Service Executive</h4>
+                                    <span className="secondary-text" style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>08/2024 – 10/2025</span>
                                 </div>
-                                <p style={{ fontStyle: 'italic', marginBottom: '0.3rem', fontSize: '0.9rem' }}>Karur Vysya Bank LTD, Ernakulam</p>
+                                <p style={{ fontStyle: 'italic', marginBottom: '0.3rem', fontSize: '0.9rem' }}>Karur Vysya Bank Ltd, Ernakulam</p>
                                 <ul style={{ paddingLeft: '1.2rem', color: 'var(--color-text-muted)', fontSize: '0.9rem' }} className="secondary-text">
-                                    <li>Managed financial portfolios and customer relationships.</li>
-                                    <li>Ensured compliance with banking regulations and operational standards.</li>
+                                    <li>Managed retail/corporate portfolios, CRM workflows, and customer relationships.</li>
+                                    <li>Ensured strict adherence to KYC/AML compliance and operational standards.</li>
                                 </ul>
                             </div>
 
@@ -187,21 +188,22 @@ const Resume: React.FC = () => {
                                     <h4 style={{ fontSize: '1.1rem', fontWeight: 600 }}>Marketing Intern</h4>
                                     <span className="secondary-text" style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>04/2023 – 05/2023</span>
                                 </div>
-                                <p style={{ fontStyle: 'italic', marginBottom: '0.3rem', fontSize: '0.9rem' }}>Le Meridien, Kochi</p>
+                                <p style={{ fontStyle: 'italic', marginBottom: '0.3rem', fontSize: '0.9rem' }}>Le Méridien, Kochi</p>
                             </div>
                         </section>
 
-                        {/* Achievements */}
+                        {/* Achievements & Certifications */}
                         <section>
                             <h3 className="primary-text" style={{ fontSize: '1.4rem', color: 'var(--color-primary)', borderBottom: '1px solid rgba(128,128,128,0.2)', paddingBottom: '0.5rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                                <Award size={20} /> Achievements
+                                <Award size={20} /> Achievements &amp; Certifications
                             </h3>
                             <ul style={{ paddingLeft: '1.2rem', color: 'var(--color-text-muted)', fontSize: '0.9rem', lineHeight: '1.5' }} className="secondary-text">
-                                <li>Guided a 5-member team in <strong>Kombatts 2k24</strong>.</li>
-                                <li>Key Hospitality Organizer for <strong>Kombatts 2K23</strong> Management Fest.</li>
-                                <li>Lead Organizer for <strong>Job Mela 2K23</strong> (Largest Job Fair).</li>
-                                <li>Volunteered for <strong>GTEK Marathon 2k24</strong>.</li>
-                                <li>Certified <strong>Microsoft Excel Specialist</strong> (2023).</li>
+                                <li><strong>Best Coordinator (Oct 2026)</strong> — Brototype Communication Sessions.</li>
+                                <li><strong>Consistency Prize</strong> — Month-long Word Exploration Game (Brototype).</li>
+                                <li><strong>Onam Fest Naming Winner ("Armadham")</strong> — Brototype.</li>
+                                <li>Team Lead in <strong>Kombatts 2k24</strong>; Lead Organizer for <strong>Job Mela 2K23</strong>; Volunteer for <strong>GTEK Marathon 2k24</strong>.</li>
+                                <li><strong>PwC Launchpad Program (14 Courses)</strong> — LinkedIn Learning (2023).</li>
+                                <li><strong>Basics of Digital Marketing</strong> — AdBerry (2024); <strong>Microsoft Certified Excel Specialist</strong> (2023).</li>
                             </ul>
                         </section>
                     </div>
@@ -213,24 +215,23 @@ const Resume: React.FC = () => {
                             <h3 className="primary-text" style={{ fontSize: '1.4rem', color: 'var(--color-primary)', borderBottom: '1px solid rgba(128,128,128,0.2)', paddingBottom: '0.5rem', marginBottom: '1rem' }}>Education</h3>
 
                             <div style={{ marginBottom: '1.5rem' }}>
-                                <strong style={{ display: 'block', fontSize: '1rem' }}>MBA (Marketing & Finance)</strong>
+                                <strong style={{ display: 'block', fontSize: '1rem' }}>MERN Stack Web Development</strong>
+                                <span className="secondary-text" style={{ display: 'block', color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '0.2rem' }}>12/2025 – Present</span>
+                                <p style={{ fontSize: '0.9rem' }}>Brototype, Kochi</p>
+                            </div>
+
+                            <div style={{ marginBottom: '1.5rem' }}>
+                                <strong style={{ display: 'block', fontSize: '1rem' }}>MBA (Marketing &amp; Finance)</strong>
                                 <span className="secondary-text" style={{ display: 'block', color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '0.2rem' }}>2022 – 2024</span>
-                                <p style={{ fontSize: '0.9rem' }}>Kochi Business School</p>
+                                <p style={{ fontSize: '0.9rem' }}>Kochi Business School, MG University</p>
                                 <p style={{ fontSize: '0.85rem', color: 'var(--color-text-muted)' }}>Score: 67%</p>
                             </div>
 
                             <div style={{ marginBottom: '1.5rem' }}>
-                                <strong style={{ display: 'block', fontSize: '1rem' }}>BCom Computer App.</strong>
+                                <strong style={{ display: 'block', fontSize: '1rem' }}>BCom Computer Applications</strong>
                                 <span className="secondary-text" style={{ display: 'block', color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '0.2rem' }}>2019 – 2022</span>
                                 <p style={{ fontSize: '0.9rem' }}>Swamy Saswathikananda College</p>
                                 <p style={{ fontSize: '0.85rem', color: 'var(--color-text-muted)' }}>Score: 72%</p>
-                            </div>
-
-                            <div style={{ marginBottom: '1.5rem' }}>
-                                <strong style={{ display: 'block', fontSize: '1rem' }}>Plus Two</strong>
-                                <span className="secondary-text" style={{ display: 'block', color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '0.2rem' }}>2017 – 2019</span>
-                                <p style={{ fontSize: '0.9rem' }}>Sacred Hearts, Thevara</p>
-                                <p style={{ fontSize: '0.85rem', color: 'var(--color-text-muted)' }}>Score: 89%</p>
                             </div>
                         </section>
 
@@ -267,7 +268,7 @@ const Resume: React.FC = () => {
                                 </div>
                                 <div>
                                     <strong>Hazel Austin</strong><br />
-                                    Marketing Manager, Le Meridien<br />
+                                    Marketing Manager, Le Méridien<br />
                                     +91 97452 25100
                                 </div>
                             </div>
