@@ -11,14 +11,14 @@ const Contact: React.FC = () => {
     });
 
     const [errors, setErrors] = useState<{ [key: string]: string }>({});
-    const [isSubmitted, setIsSubmitted] = useState(false);
+    const [isSending, setIsSending] = useState(false);
 
     const validate = () => {
-        let tempErrors: { [key: string]: string } = {};
-        if (!formData.name) tempErrors.name = "Name is required";
-        if (!formData.email) tempErrors.email = "Email is required";
-        else if (!/\S+@\S+\.\S+/.test(formData.email)) tempErrors.email = "Email is invalid";
-        if (!formData.message) tempErrors.message = "Message is required";
+        const tempErrors: { [key: string]: string } = {};
+        if (!formData.name.trim()) tempErrors.name = "Name is required";
+        if (!formData.email.trim()) tempErrors.email = "Email is required";
+        else if (!/\S+@\S+\.\S+/.test(formData.email.trim())) tempErrors.email = "Email is invalid";
+        if (!formData.message.trim()) tempErrors.message = "Message is required";
 
         setErrors(tempErrors);
         return Object.keys(tempErrors).length === 0;
@@ -27,46 +27,49 @@ const Contact: React.FC = () => {
     const handleSubmit = (e: React.FormEvent) => {
         e.preventDefault();
 
-        if (validate()) {
-            setIsSubmitted(true);
+        if (isSending || !validate()) return;
+        setIsSending(true);
 
-            // EMAILJS INTEGRATION
-            // Replace these Placeholders with your actual EmailJS keys!
-            // 1. Sign up at https://www.emailjs.com/
-            // 2. Create a service (e.g., Gmail) -> Get SERVICE_ID
-            // 3. Create a template -> Get TEMPLATE_ID
-            // 4. Go to Account > API Keys -> Get PUBLIC_KEY
+        // EMAILJS INTEGRATION
+        // Replace these Placeholders with your actual EmailJS keys!
+        // 1. Sign up at https://www.emailjs.com/
+        // 2. Create a service (e.g., Gmail) -> Get SERVICE_ID
+        // 3. Create a template -> Get TEMPLATE_ID
+        // 4. Go to Account > API Keys -> Get PUBLIC_KEY
 
-            const SERVICE_ID = 'service_3kegl6h';
-            const TEMPLATE_ID = 'template_z82x6ec';
-            const PUBLIC_KEY = 'q3js1XcnqNymPjJzg';
+        const SERVICE_ID = 'service_3kegl6h';
+        const TEMPLATE_ID = 'template_z82x6ec';
+        const PUBLIC_KEY = 'q3js1XcnqNymPjJzg';
 
-            emailjs.send(
-                SERVICE_ID,
-                TEMPLATE_ID,
-                {
-                    name: formData.name,
-                    email: formData.email,
-                    subject: formData.subject || 'New Portfolio Inquiry',
-                    message: formData.message,
-                },
-                PUBLIC_KEY
-            ).then((result) => {
-                console.log('Email sent successfully:', result.text);
-                setIsSubmitted(false);
-                alert('Message Sent Successfully!');
-                setFormData({ name: '', email: '', subject: '', message: '' });
-            }, (error) => {
-                console.error('Email sending failed:', error.text);
-                setIsSubmitted(false);
-                alert('Failed to send message. Please try again later.');
-            });
-        }
+        emailjs.send(
+            SERVICE_ID,
+            TEMPLATE_ID,
+            {
+                name: formData.name.trim(),
+                email: formData.email.trim(),
+                subject: formData.subject.trim() || 'New Portfolio Inquiry',
+                message: formData.message.trim(),
+            },
+            PUBLIC_KEY
+        ).then((result) => {
+            console.log('Email sent successfully:', result.text);
+            alert('Message Sent Successfully!');
+            setFormData({ name: '', email: '', subject: '', message: '' });
+            setErrors({});
+        }, (error) => {
+            console.error('Email sending failed:', error.text);
+            alert('Failed to send message. Please try again later.');
+        }).finally(() => {
+            setIsSending(false);
+        });
     };
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
         const { name, value } = e.target;
         setFormData({ ...formData, [name]: value });
+        if (errors[name]) {
+            setErrors({ ...errors, [name]: '' });
+        }
     };
 
     return (
@@ -217,7 +220,7 @@ const Contact: React.FC = () => {
                             {errors.message && <span style={{ color: 'var(--color-secondary)', fontSize: '0.875rem' }}>{errors.message}</span>}
                         </div>
 
-                        <button type="submit" style={{
+                        <button type="submit" disabled={isSending} style={{
                             padding: '1rem',
                             backgroundColor: 'var(--color-primary)',
                             color: 'white',
@@ -226,9 +229,11 @@ const Contact: React.FC = () => {
                             display: 'flex',
                             alignItems: 'center',
                             justifyContent: 'center',
-                            gap: '0.5rem'
+                            gap: '0.5rem',
+                            opacity: isSending ? 0.7 : 1,
+                            cursor: isSending ? 'not-allowed' : 'pointer'
                         }}>
-                            <Send size={18} /> {isSubmitted ? 'Message Sent!' : 'Send Message'}
+                            <Send size={18} /> {isSending ? 'Sending...' : 'Send Message'}
                         </button>
                     </form>
                 </div>
